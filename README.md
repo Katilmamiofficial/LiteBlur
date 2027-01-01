@@ -169,11 +169,18 @@ uninstall.
 ## Repository activity
 
 <p align="center">
-  <a href="https://github.com/Katilmamiofficial/LiteBlur"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Katilmamiofficial&repo=LiteBlur&theme=material-palenight&hide_border=true&border_radius=16" alt="LiteBlur repository stats"></a>
+  <a href="https://github.com/Katilmamiofficial/LiteBlur">
+    <img src="docs/logo.png" width="88" alt="LiteBlur icon">
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/last-commit/Katilmamiofficial/LiteBlur?style=flat-square&label=last%20commit&color=6750A4&labelColor=1C1B1F" alt="Last commit">
-  <img src="https://img.shields.io/github/commit-activity/m/Katilmamiofficial/LiteBlur?style=flat-square&label=commits%2Fmonth&color=625B71&labelColor=1C1B1F" alt="Commit activity">
-  <img src="https://img.shields.io/github/v/release/Katilmamiofficial/LiteBlur?style=flat-square&label=latest&color=7D5260&labelColor=1C1B1F" alt="Latest version">
+  <a href="https://github.com/Katilmamiofficial/LiteBlur/releases/latest"><img src="https://img.shields.io/github/v/release/Katilmamiofficial/LiteBlur?style=for-the-badge&label=latest%20release&color=6750A4&labelColor=1C1B1F" alt="Latest release"></a>
+  <a href="https://github.com/Katilmamiofficial/LiteBlur/commits/main"><img src="https://img.shields.io/github/last-commit/Katilmamiofficial/LiteBlur?style=for-the-badge&label=last%20commit&color=625B71&labelColor=1C1B1F" alt="Last commit"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/commit-activity/m/Katilmamiofficial/LiteBlur?style=flat-square&label=commits%2Fmonth&color=6750A4&labelColor=1C1B1F" alt="Commit activity">
+  <img src="https://img.shields.io/github/stars/Katilmamiofficial/LiteBlur?style=flat-square&label=stars&color=625B71&labelColor=1C1B1F" alt="Stars">
+  <img src="https://img.shields.io/github/forks/Katilmamiofficial/LiteBlur?style=flat-square&label=forks&color=7D5260&labelColor=1C1B1F" alt="Forks">
 </p>
