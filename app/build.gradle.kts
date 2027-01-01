@@ -39,8 +39,8 @@ android {
         applicationId = "com.katilmami.liteblur"
         minSdk = 33
         targetSdk = 34
-        versionCode = 20
-        versionName = "0.5.8"
+        versionCode = 21
+        versionName = "0.5.9"
     }
 
     signingConfigs {

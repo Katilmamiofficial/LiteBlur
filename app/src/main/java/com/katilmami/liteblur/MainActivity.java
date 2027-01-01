@@ -182,6 +182,7 @@ public class MainActivity extends Activity {
             TextView desc = row.findViewById(R.id.row_desc);
             EditText value = row.findViewById(R.id.row_value);
             MaterialSwitch sw = row.findViewById(R.id.row_switch);
+            value.setSaveEnabled(false);
 
             int titleRes = dimenTitleRes(name);
             if (titleRes != 0) {
