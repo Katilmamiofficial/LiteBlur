@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiteBlur</string>
+    <string name="app_description">LiteBlur SystemUI kaynak ayarları, kontrol merkezi animasyonu ve güç menüsü bulanıklık modülü.</string>
+    <string name="xposed_description">LiteBlur kaynak override değerlerini ve tam animasyon davranışını SystemUI\'ye uygular.</string>
+
+    <string name="badge_hyperos">HyperOS 2–4</string>
+
+    <string name="app_subtitle">SystemUI kaynak ayarları ve kontrol merkezi animasyonu</string>
+
+    <string name="section_preset">Hazır ayar</string>
+    <string name="preset_basic">Basic</string>
+    <string name="preset_animation">Animation</string>
+    <string name="preset_custom">Özel</string>
+    <string name="preset_hint">Animation, Basic ayarlarına tam animasyon ekler.</string>
+
+    <string name="section_resources">Kaynaklar</string>
+    <string name="section_sizes">Boyutlar</string>
+    <string name="section_animation">Animasyon</string>
+    <string name="section_power_menu">Güç menüsü</string>
+    <string name="section_language">Dil</string>
+    <string name="footer_support">HyperOS 2, 3 ve 4 desteklenir</string>
+
+    <string name="btn_reset">Sıfırla</string>
+    <string name="btn_restart">SystemUI\'yi yenile</string>
+
+    <string name="settings_title">Ayarlar</string>
+    <string name="back_desc">Geri</string>
+    <string name="section_appearance">Tema</string>
+    <string name="theme_dynamic">Dinamik</string>
+    <string name="theme_light">Beyaz</string>
+    <string name="theme_dark">Siyah</string>
+    <string name="theme_hint">Dinamik, sistem temasını ve duvar kağıdı renklerini takip eder.</string>
+    <string name="language_hint">LiteBlur uygulamasının dilini değiştirir.</string>
+
+    <string name="language_english">English</string>
+    <string name="language_turkish">Türkçe</string>
+
+    <string name="row_title_placeholder">Başlık</string>
+    <string name="row_desc_placeholder">Açıklama</string>
+    <string name="bool_default_desc">Bu SystemUI ayarını uygular.</string>
+
+    <string name="int_title">Kontrol Merkezi\'ni kullan</string>
+    <string name="int_desc">Klasik kontrol paneli yerine yeni Kontrol Merkezi\'ni kullanır.</string>
+    <string name="dimen_desc">%1$s Varsayılan: %2$d px</string>
+    <string name="anim_title">Tam Kontrol Merkezi animasyonu</string>
+    <string name="anim_desc">Düşük segment cihazlarda bile tam animasyonları kullanır.</string>
+    <string name="power_menu_blur_title">Bulanık güç menüsü</string>
+    <string name="power_menu_blur_desc">Güç menüsü arkasına Kontrol Merkezi\'ndeki gibi hareketsiz bulanıklık ekler.</string>
+
+    <string name="bool_config_switch_sim_locked_tips">SIM kilidi ipuçları</string>
+    <string name="bool_config_switch_sim_locked_tips_desc">SIM kart kilitliyken yardımcı ipuçlarını gösterir.</string>
+    <string name="bool_force_shade_low_end_anim">Gölge animasyonları</string>
+    <string name="bool_force_shade_low_end_anim_desc">Düşük segment cihazlarda bildirim gölgesi animasyonlarını tam gösterir.</string>
+    <string name="bool_shade_screenshot_blur">Kontrol Merkezi bulanıklığı</string>
+    <string name="bool_shade_screenshot_blur_desc">Kontrol Merkezi arkasında hareketsiz bulanık arka plan kullanır.</string>
+    <string name="bool_status_bar_separate_data_and_voice">Ayrı sinyal simgeleri</string>
+    <string name="bool_status_bar_separate_data_and_voice_desc">Mobil veri ve ses sinyalini durum çubuğunda ayrı simgeler olarak gösterir.</string>
+
+    <string name="dimen_rounded_corner_content_padding">Köşe boşluğu</string>
+    <string name="dimen_rounded_corner_content_padding_desc">İçerik ile yuvarlak ekran köşeleri arasındaki boşluk.</string>
+    <string name="dimen_status_bar_padding_top">Durum çubuğu boşluğu</string>
+    <string name="dimen_status_bar_padding_top_desc">Durum çubuğu içeriğinin üstündeki boşluk.</string>
+
+    <string name="toast_basic_applied">Basic preseti uygulandı</string>
+    <string name="toast_restarting">SystemUI yeniden başlatılıyor…</string>
+    <string name="toast_restarted">SystemUI yeniden başlatıldı</string>
+    <string name="error_root_denied">Root izni reddedildi. LSPosed, Magisk veya KernelSU üzerinden bu uygulamaya root izni verin.</string>
+    <string name="error_root_command">Root komutu çalıştırılamadı: %1$s</string>
+</resources>

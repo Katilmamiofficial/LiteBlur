@@ -1,0 +1,104 @@
+<div align="center">
+
+# LiteBlur {{VERSION}}
+
+**HyperOS SystemUI tweaks without touching system APKs — Control Center animation, resource presets and a blurred power menu.**
+
+[![Download APK](https://img.shields.io/badge/Download_APK-{{VERSION}}-6750A4?style=for-the-badge&logo=android&logoColor=white)]({{APK_URL}})
+&nbsp;
+[![All releases](https://img.shields.io/badge/All_releases-GitHub-625B71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/{{OWNER}}/{{REPO_NAME}}/releases)
+
+<br>
+
+![HyperOS 2 | 3 | 4](https://img.shields.io/badge/HyperOS-2%20%7C%203%20%7C%204-7D5260?style=for-the-badge&labelColor=1C1B1F)
+![LSPosed module](https://img.shields.io/badge/LSPosed-module-6750A4?style=for-the-badge&labelColor=1C1B1F)
+![Build {{BUILD}}](https://img.shields.io/badge/build-{{BUILD}}-625B71?style=for-the-badge&labelColor=1C1B1F)
+
+</div>
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="{{SHOT_LIGHT}}" width="38%" alt="LiteBlur light theme">&nbsp;<img src="{{SHOT_DARK}}" width="38%" alt="LiteBlur dark theme">
+</p>
+
+<p align="center"><sub>Dynamic, Light and Dark appearance · English &amp; Türkçe</sub></p>
+
+## What's new
+
+{{COMMITS}}
+
+## Highlights
+
+| Feature | Details |
+| :--- | :--- |
+| **One-tap presets** | Start from **Basic** or **Animation**, then fine-tune every switch. |
+| **Blurred power menu** | Adds the same static screenshot blur behind the power menu as Control Center. |
+| **Full Control Center animation** | Uses the full animation on low-end devices too. |
+| **Material You interface** | Follows your wallpaper colors, with Dynamic / Light / Dark appearance in Settings. |
+| **Built-in SystemUI restart** | Apply changes without a terminal. |
+| **English & Türkçe** | Switch language from the in-app Settings screen. |
+
+| Preset | What it does |
+| :--- | :--- |
+| **Basic** | Applies LiteBlur's base resource tweaks, control-panel flag and default sizes. |
+| **Animation** | Everything in Basic, plus forces the full Control Center animation on low-end devices. |
+| **Custom** | Shown automatically when you change any setting manually. |
+
+## Installation
+
+1. Download the APK above and install it.
+2. Enable **LiteBlur** in the LSPosed manager.
+3. Select both scopes: `com.android.systemui` and `miui.systemui.plugin`.
+4. Open LiteBlur, pick a preset and tap **Restart SystemUI**.
+
+> [!IMPORTANT]
+> Settings are read when SystemUI starts. Restart SystemUI or reboot after changing a setting.
+
+> [!NOTE]
+> Coming from a build signed with a different key? Uninstall it once before installing this release. Later updates install over it normally.
+
+## Build info
+
+| Build | Details |
+| :--- | :--- |
+| **Version** | `{{VERSION}}` · build `{{BUILD}}` |
+| **APK** | `{{APK}}` · {{APK_SIZE}} |
+| **SHA-256** | `{{APK_SHA256}}` |
+| **Signature** | {{SIGNED_NOTE}} |
+| **Commit** | `{{SHORT_SHA}}` · {{DATE}} |
+| **Package** | `com.katilmami.liteblur` |
+| **Scope** | `com.android.systemui`, `miui.systemui.plugin` |
+
+<details>
+<summary><strong>Troubleshooting</strong></summary>
+
+<br>
+
+- **Nothing changed after saving a setting** — tap **Restart SystemUI** or reboot.
+- **Power menu has no blur** — check that both modules are in the LSPosed scope and look at logs: `logcat | grep LiteBlur`. A working blur logs `Power menu blur applied (...)`. If capture is unavailable it keeps the stock background.
+- **Animation preset does nothing** — enable the module for `miui.systemui.plugin` and restart SystemUI.
+- **Secure content looks black in the power menu background** — protected windows such as banking apps may be captured as black. The stock background is kept whenever capture fails.
+- **Root restart fails** — grant root access to LiteBlur in LSPosed, Magisk or KernelSU.
+
+</details>
+
+<details>
+<summary><strong>Technical details</strong></summary>
+
+<br>
+
+- Resource IDs are resolved at runtime with `getIdentifier`; resources missing from stock APKs get synthetic IDs.
+- `MainPanelController$Companion.getLowEndAnim()` returns `false` when the animation option is enabled.
+- Power menu blur captures at half resolution with blur radius `75` and tint `0x4D555555` (`SRC_ATOP`), with a `RenderEffect` fallback when capture-time APIs are unavailable.
+- HyperOS 1 is not supported.
+
+</details>
+
+---
+
+<p align="center">
+  <sub>Made for HyperOS 2, 3 and 4 · <a href="https://github.com/{{OWNER}}/{{REPO_NAME}}/issues">Report an issue</a> · <a href="https://github.com/{{OWNER}}/{{REPO_NAME}}">Source code</a></sub>
+</p>

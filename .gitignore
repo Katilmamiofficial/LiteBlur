@@ -1,0 +1,41 @@
+# Gradle and Android build output
+.gradle/
+build/
+**/build/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+output.json
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local configuration and generated release notes
+local.properties
+RELEASE_NOTES.md
+
+# IDE and editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Signing material and secrets (never commit)
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+signing/
+.env
+.env.*

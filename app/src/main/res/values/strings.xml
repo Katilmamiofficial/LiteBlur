@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiteBlur</string>
+    <string name="app_description">LiteBlur SystemUI resource settings, Control Center animation and power menu blur module.</string>
+    <string name="xposed_description">Applies LiteBlur resource overrides and full animation behavior to SystemUI.</string>
+
+    <string name="badge_hyperos">HyperOS 2–4</string>
+
+    <string name="app_subtitle">SystemUI resource settings and Control Center animation</string>
+
+    <string name="section_preset">Preset</string>
+    <string name="preset_basic">Basic</string>
+    <string name="preset_animation">Animation</string>
+    <string name="preset_custom">Custom</string>
+    <string name="preset_hint">Animation adds full motion to the Basic settings.</string>
+
+    <string name="section_resources">Resources</string>
+    <string name="section_sizes">Sizes</string>
+    <string name="section_animation">Animation</string>
+    <string name="section_power_menu">Power menu</string>
+    <string name="section_language">Language</string>
+    <string name="footer_support">Supports HyperOS 2, 3 and 4</string>
+
+    <string name="btn_reset">Reset</string>
+    <string name="btn_restart">Restart SystemUI</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="back_desc">Back</string>
+    <string name="section_appearance">Theme</string>
+    <string name="theme_dynamic">Dynamic</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_hint">Dynamic follows the system and your wallpaper colors.</string>
+    <string name="language_hint">Changes the language of the LiteBlur app.</string>
+
+    <string name="language_english">English</string>
+    <string name="language_turkish">Türkçe</string>
+
+    <string name="row_title_placeholder">Title</string>
+    <string name="row_desc_placeholder">Description</string>
+    <string name="bool_default_desc">Applies this SystemUI tweak.</string>
+
+    <string name="int_title">Use Control Center</string>
+    <string name="int_desc">Uses the new Control Center instead of the classic control panel.</string>
+    <string name="dimen_desc">%1$s Default: %2$d px</string>
+    <string name="anim_title">Full Control Center animation</string>
+    <string name="anim_desc">Always uses full animations, even on low-end devices.</string>
+    <string name="power_menu_blur_title">Blurred power menu</string>
+    <string name="power_menu_blur_desc">Adds the same static blur behind the power menu as Control Center.</string>
+
+    <string name="bool_config_switch_sim_locked_tips">SIM lock tips</string>
+    <string name="bool_config_switch_sim_locked_tips_desc">Shows helpful tips when a SIM card is locked.</string>
+    <string name="bool_force_shade_low_end_anim">Shade animations</string>
+    <string name="bool_force_shade_low_end_anim_desc">Keeps full notification shade animations on low-end devices.</string>
+    <string name="bool_shade_screenshot_blur">Control Center blur</string>
+    <string name="bool_shade_screenshot_blur_desc">Uses a static blurred background behind Control Center.</string>
+    <string name="bool_status_bar_separate_data_and_voice">Separate signal icons</string>
+    <string name="bool_status_bar_separate_data_and_voice_desc">Shows mobile data and voice signal as separate status bar icons.</string>
+
+    <string name="dimen_rounded_corner_content_padding">Corner spacing</string>
+    <string name="dimen_rounded_corner_content_padding_desc">Space between content and rounded screen corners.</string>
+    <string name="dimen_status_bar_padding_top">Status bar spacing</string>
+    <string name="dimen_status_bar_padding_top_desc">Space above the status bar content.</string>
+
+    <string name="toast_basic_applied">Basic preset applied</string>
+    <string name="toast_restarting">Restarting SystemUI…</string>
+    <string name="toast_restarted">SystemUI restarted</string>
+    <string name="error_root_denied">Root access denied. Grant root access to this app in LSPosed, Magisk or KernelSU.</string>
+    <string name="error_root_command">Could not run root command: %1$s</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Material You (Monet) palette for light mode.
+        Each role is mapped to the Android dynamic color tonal palettes that
+        the system derives from the wallpaper on Android 12+.
+    -->
+    <color name="bg">@android:color/system_neutral1_50</color>
+    <color name="surface">@android:color/system_neutral1_0</color>
+    <color name="surface_alt">@android:color/system_neutral1_100</color>
+    <color name="surface_pressed">@android:color/system_neutral1_200</color>
+    <color name="outline">@android:color/system_neutral2_200</color>
+    <color name="divider">@android:color/system_neutral2_100</color>
+
+    <color name="text_primary">@android:color/system_neutral1_900</color>
+    <color name="text_secondary">@android:color/system_neutral2_700</color>
+    <color name="text_tertiary">@android:color/system_neutral2_600</color>
+
+    <color name="primary">@android:color/system_accent1_600</color>
+    <color name="on_primary">@android:color/system_accent1_0</color>
+    <color name="primary_container">@android:color/system_accent1_100</color>
+    <color name="on_primary_container">@android:color/system_accent1_900</color>
+    <color name="preset_hint">@android:color/system_accent1_800</color>
+    <color name="preset_track">@android:color/system_accent1_200</color>
+
+    <color name="secondary_container">@android:color/system_accent2_100</color>
+    <color name="on_secondary_container">@android:color/system_accent2_900</color>
+    <color name="tertiary_container">@android:color/system_accent3_100</color>
+    <color name="on_tertiary_container">@android:color/system_accent3_900</color>
+
+    <color name="switch_off">@android:color/system_neutral2_100</color>
+    <color name="switch_thumb_off">@android:color/system_neutral2_500</color>
+
+    <color name="danger">#BA1A1A</color>
+    <color name="on_danger">#FFFFFF</color>
+
+    <color name="ripple">#1F000000</color>
+</resources>

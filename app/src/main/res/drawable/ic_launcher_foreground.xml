@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-8">
+
+        <!-- Back light orb -->
+        <path android:pathData="M66,44 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="52"
+                    android:startY="29"
+                    android:endX="80"
+                    android:endY="59"
+                    android:startColor="#E0F2FE"
+                    android:endColor="#38BDF8" />
+            </aapt:attr>
+        </path>
+
+        <!-- Frosted glass card shadow -->
+        <path
+            android:fillColor="#30000000"
+            android:pathData="M41,41 H69 A12,12 0 0 1 81,53 V73 A12,12 0 0 1 69,85 H41 A12,12 0 0 1 29,73 V53 A12,12 0 0 1 41,41 Z" />
+
+        <!-- Frosted glass card -->
+        <path
+            android:fillColor="#33FFFFFF"
+            android:pathData="M39,38 H67 A12,12 0 0 1 79,50 V70 A12,12 0 0 1 67,82 H39 A12,12 0 0 1 27,70 V50 A12,12 0 0 1 39,38 Z"
+            android:strokeColor="#99FFFFFF"
+            android:strokeWidth="1.6" />
+
+        <!-- Top slider -->
+        <path
+            android:fillColor="#66FFFFFF"
+            android:pathData="M39.5,52 H62.5 A2.5,2.5 0 0 1 65,54.5 A2.5,2.5 0 0 1 62.5,57 H39.5 A2.5,2.5 0 0 1 37,54.5 A2.5,2.5 0 0 1 39.5,52 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M60,54.5 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+        <!-- Bottom slider -->
+        <path
+            android:fillColor="#66FFFFFF"
+            android:pathData="M39.5,63 H62.5 A2.5,2.5 0 0 1 65,65.5 A2.5,2.5 0 0 1 62.5,68 H39.5 A2.5,2.5 0 0 1 37,65.5 A2.5,2.5 0 0 1 39.5,63 Z" />
+        <path
+            android:fillColor="#7DD3FC"
+            android:pathData="M46,65.5 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    </group>
+</vector>
